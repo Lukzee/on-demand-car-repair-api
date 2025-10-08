@@ -10,8 +10,8 @@ $phone = $data['phone'] ?? '';
 $password = $data['password'] ?? '';
 $role = $data['role'] ?? 'driver';
 $specialization = $data['specialization'] ?? null;
-$latitude = $data['latitude'] ?? null;
-$longitude = $data['longitude'] ?? null;
+$latitude = null;
+$longitude = null;
 
 if (!$name || !$email || !$phone || !$password) {
     echo json_encode(["status" => "error", "message" => "All fields required"]);
