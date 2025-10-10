@@ -29,7 +29,8 @@ if ($row = $result->fetch_assoc()) {
                 "role" => $row['role'],
                 "specialization" => $row['specialization'],
                 "latitude" => $row['latitude'],
-                "longitude" => $row['longitude']
+                "longitude" => $row['longitude'],
+                "is_available" => $row['is_available']
             ]
         ]);
     } else {
